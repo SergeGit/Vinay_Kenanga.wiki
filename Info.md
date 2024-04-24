@@ -1,11 +1,12 @@
 # Intro
-* Model type - hover capable torpedo style (SouthHampton [Delphin2](https://nora.nerc.ac.uk/id/eprint/507416/1/Delphin2.pdf), [SotonAUV](https://www.researchgate.net/publication/39997311_SotonAUV_University_of_Southampton_Entry_into_the_2007_Student_Autonomous_Underwater_Challenge_-_Europe)) - [Videos](https://www.youtube.com/@lvsteenson/videos), 
+* Model type - hover capable torpedo style (SouthHampton [Delphin2](https://nora.nerc.ac.uk/id/eprint/507416/1/Delphin2.pdf), [SotonAUV](https://www.researchgate.net/publication/39997311_SotonAUV_University_of_Southampton_Entry_into_the_2007_Student_Autonomous_Underwater_Challenge_-_Europe): [Videos](https://www.youtube.com/@lvsteenson/videos), [Thesis](https://eprints.soton.ac.uk/355697/1/thesis_leo_steenson.pdf))
+* Model CPS drone - [Instructable](https://www.instructables.com/Overview-of-the-CPS-5-Underwater-Drone/)
 
 # Study
 * Thrust calculator (MATLAB) - [FileExchange](https://nl.mathworks.com/matlabcentral/fileexchange/154181-net-thrust-calculator-for-underwater-rov?s_tid=ta_fx_results)
 * Buoyancy calculation
 * Drag coefficient - [SotonAUV](https://www.researchgate.net/publication/39997311_SotonAUV_University_of_Southampton_Entry_into_the_2007_Student_Autonomous_Underwater_Challenge_-_Europe)
-* AUV modelling 6 DoF - [MATLAB modelling](https://github.com/mathworks/AUV-modeling-and-sim)
+* AUV modelling 6 DoF - [MATLAB modelling](https://github.com/mathworks/AUV-modeling-and-sim), [Mathworks modelling](https://nl.mathworks.com/videos/modeling-and-simulation-of-an-autonomous-underwater-vehicle-1586937688878.html)
 * Vehicle performance - [Delphin2](https://nora.nerc.ac.uk/id/eprint/507416/1/Delphin2.pdf)
 
 # Mechanical
@@ -26,6 +27,7 @@
 # Autonomy and control
 ## Movement
 * Stabilization
+* Depth control - [Delphin2 depth control](https://eprints.soton.ac.uk/403014/1/depth-pitch_pid_revised_2.pdf)
 * Vector control
 
 ## Navigation
