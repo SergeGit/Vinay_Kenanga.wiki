@@ -7,7 +7,7 @@
 * Buoyancy calculation
 * Drag coefficient - [SotonAUV](https://www.researchgate.net/publication/39997311_SotonAUV_University_of_Southampton_Entry_into_the_2007_Student_Autonomous_Underwater_Challenge_-_Europe)
 * AUV modelling 6 DoF - [MATLAB modelling](https://github.com/mathworks/AUV-modeling-and-sim), [Mathworks modelling](https://nl.mathworks.com/videos/modeling-and-simulation-of-an-autonomous-underwater-vehicle-1586937688878.html)
-* Vehicle dynamics - [AUV deepdive MATLAB](https://github.com/mathworks-robotics/modeling-and-simulation-of-an-AUV-in-Simulink?tab=readme-ov-file), [MATLB deepdive](https://nl.mathworks.com/videos/series/auv-deep-dive.html), [MATHWORKS AUV](https://nl.mathworks.com/solutions/aerospace-defense/auv.html)
+* Vehicle dynamics simulation - [AUV deepdive MATLAB](https://github.com/mathworks-robotics/modeling-and-simulation-of-an-AUV-in-Simulink?tab=readme-ov-file), [MATLB deepdive](https://nl.mathworks.com/videos/series/auv-deep-dive.html), [MATHWORKS AUV](https://nl.mathworks.com/solutions/aerospace-defense/auv.html)
 * Vehicle performance - [Delphin2](https://nora.nerc.ac.uk/id/eprint/507416/1/Delphin2.pdf)
 * [3D path following](https://github.com/chuanstudyup/AUV-Path-Following-Simulation)
 
