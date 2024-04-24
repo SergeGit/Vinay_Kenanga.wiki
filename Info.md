@@ -60,6 +60,8 @@ Determining underwater stability typically involves a combination of theoretical
 ## Navigation
 * Dead reckoning
 * Path planner (automatic updating)
+* Acoustic tracking
+* Homing
 
 
 
