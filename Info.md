@@ -17,6 +17,10 @@
 * Tail unit
 * Fairings (Hull)
 
+![image](https://github.com/SergeGit/Vinay_Kenanga/assets/22202747/36bfd787-eda9-491f-bede-62adaf4fff15)
+
+
+
 # Electronics
 ## System overview - [Delphin2](https://nora.nerc.ac.uk/id/eprint/507416/1/Delphin2.pdf)
 * Energy source
