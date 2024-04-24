@@ -1,6 +1,6 @@
 **Home**
 ***
-[Home]
+[Home](Home)
 
 **Study**
 ***
