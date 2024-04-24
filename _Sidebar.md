@@ -1,9 +1,10 @@
 **Home**
+* [Introduction](Home)
+
+
 ***
-[Home](Home)
 
 **Study**
-***
 
 **Mechanical**
 ***
