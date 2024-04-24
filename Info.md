@@ -19,11 +19,15 @@
 ## System overview - [Delphin2](https://nora.nerc.ac.uk/id/eprint/507416/1/Delphin2.pdf)
 * Energy source
 * Computing power
-* Motor control
+* Motor control (Thrusters)
 * Sensors
 * External communication
 
 # Autonomy and control
+## Movement
+* Stabilization
+* Vector control
+
 ## Navigation
 * Dead reckoning
 * Path planner (automatic updating)
