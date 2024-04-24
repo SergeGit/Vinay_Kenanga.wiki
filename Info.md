@@ -47,7 +47,10 @@
 |:-- |:--:|:-- |:-- | 
 | paper | path planning | Sliding Mode Heading Control of an Over-Actuated, Hover-Capable Autonomous Underwater Vehicle with Experimental Verification | [link](https://core.ac.uk/download/pdf/110099446.pdf) | 
 | paper| depth control | Depth Control of an Over-Actuated, Hover-Capable Autonomous Underwater Vehicle with Experimental Verification | [link](https://eprints.soton.ac.uk/403014/1/depth-pitch_pid_revised_2.pdf) | 
-| paper | Dynamics | Control of an AUV from Thruster Actuated Hover to Control Surface Actuated Flight | [link](https://eprints.soton.ac.uk/207877/1/RTO-MP-AVT-189_-_Steenson_2011.pdf) | 
+| paper | dynamics | Control of an AUV from Thruster Actuated Hover to Control Surface Actuated Flight | [link](https://eprints.soton.ac.uk/207877/1/RTO-MP-AVT-189_-_Steenson_2011.pdf) | 
+| paper | overview | Delphin2: An over actuated autonomous underwater vehicle for manoeuvring research | [link](https://nora.nerc.ac.uk/id/eprint/507416/1/Delphin2.pdf) | 
+| paper| overview | Design and Control of a Flight-Style AUV with Hovering Capability | [link](https://nora.nerc.ac.uk/id/eprint/168010/1/Design_and_Control_of_a_Flight-Style_AUV_with_Hovering_Capability.pdf) | 
+|| ||| 
 || ||| 
 
 
