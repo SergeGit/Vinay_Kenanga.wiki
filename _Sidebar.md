@@ -12,6 +12,6 @@
 **Software**
 
 ***
-**Information**
-* [Information](Info)
+**Resources**
+* [Links](Info)
 
