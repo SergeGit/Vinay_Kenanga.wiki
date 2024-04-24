@@ -36,4 +36,13 @@
 * Path planner (automatic updating)
 
 
+# Papers
+| No. | Type | Name | Link |
+|:-- |:--:|:-- |:-- | 
+| 1 | paper | Sliding Mode Heading Control of an Over-Actuated, Hover-Capable Autonomous Underwater Vehicle with Experimental Verification | [link](https://core.ac.uk/download/pdf/110099446.pdf) | 
+|| ||| 
+|| ||| 
+|| ||| 
+
+
 
