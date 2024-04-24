@@ -23,4 +23,10 @@
 * Sensors
 * External communication
 
+# Autonomy and control
+## Navigation
+* Dead reckoning
+* Path planner (automatic updating)
+
+
 
