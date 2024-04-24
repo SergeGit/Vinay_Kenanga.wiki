@@ -27,6 +27,7 @@
 # Autonomy and control
 ## Movement
 * Stabilization
+* Horizontal alignment
 * Depth control - [Delphin2 depth control](https://eprints.soton.ac.uk/403014/1/depth-pitch_pid_revised_2.pdf)
 * Vector control
 
