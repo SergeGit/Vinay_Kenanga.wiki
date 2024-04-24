@@ -37,9 +37,9 @@
 
 
 # Papers
-| No. | Type | Name | Link |
+| Type | Theme | Name | Link |
 |:-- |:--:|:-- |:-- | 
-| 1 | paper | Sliding Mode Heading Control of an Over-Actuated, Hover-Capable Autonomous Underwater Vehicle with Experimental Verification | [link](https://core.ac.uk/download/pdf/110099446.pdf) | 
+| paper | path planning | Sliding Mode Heading Control of an Over-Actuated, Hover-Capable Autonomous Underwater Vehicle with Experimental Verification | [link](https://core.ac.uk/download/pdf/110099446.pdf) | 
 || ||| 
 || ||| 
 || ||| 
