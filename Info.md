@@ -54,4 +54,9 @@
 || ||| 
 
 
+# Information sources
 
+| Name| Source | Link |
+|:-- |:--:|:-- | 
+| Southampton Maritime Robotics| Github repo | [Github](https://github.com/Southampton-Maritime-Robotics)| 
+| Autonomous Surface vessel | Bitbucket repo | [Bitbucket](https://bitbucket.org/jamesnhawkes/autonomous-ship-and-wavebuoys/src/master/) | 
