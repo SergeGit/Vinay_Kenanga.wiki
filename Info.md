@@ -1,5 +1,5 @@
 # Intro
-* Model type - hover capable torpedo style (_SouthHamptonUniversity_ [Delphin1](https://nora.nerc.ac.uk/id/eprint/168010/1/Design_and_Control_of_a_Flight-Style_AUV_with_Hovering_Capability.pdf), [Delphin2](https://nora.nerc.ac.uk/id/eprint/507416/1/Delphin2.pdf), [SotonAUV](https://www.researchgate.net/publication/39997311_SotonAUV_University_of_Southampton_Entry_into_the_2007_Student_Autonomous_Underwater_Challenge_-_Europe): [Videos](https://www.youtube.com/@lvsteenson/videos); [Thesis](https://eprints.soton.ac.uk/355697/1/thesis_leo_steenson.pdf))
+* Model type - hover capable torpedo style (_SouthHamptonUniversity_ [Delphin1](https://nora.nerc.ac.uk/id/eprint/168010/1/Design_and_Control_of_a_Flight-Style_AUV_with_Hovering_Capability.pdf), [Delphin2](https://nora.nerc.ac.uk/id/eprint/507416/1/Delphin2.pdf), [SotonAUV](https://www.researchgate.net/publication/39997311_SotonAUV_University_of_Southampton_Entry_into_the_2007_Student_Autonomous_Underwater_Challenge_-_Europe): [Videos](https://www.youtube.com/@lvsteenson/videos); [Description](https://www.southampton.ac.uk/assets/schools/ses_posters/Delphin2_FSI_2011.pdf))
 * Model CPS drone - [Instructable](https://www.instructables.com/Overview-of-the-CPS-5-Underwater-Drone/)
 
 # Study
