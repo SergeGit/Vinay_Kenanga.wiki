@@ -46,7 +46,7 @@
 | Type | Theme | Name | Link |
 |:-- |:--:|:-- |:-- | 
 | paper | path planning | Sliding Mode Heading Control of an Over-Actuated, Hover-Capable Autonomous Underwater Vehicle with Experimental Verification | [link](https://core.ac.uk/download/pdf/110099446.pdf) | 
-|| ||| 
+| paper| depth control | Depth Control of an Over-Actuated, Hover-Capable Autonomous Underwater Vehicle with Experimental Verification | [link](https://eprints.soton.ac.uk/403014/1/depth-pitch_pid_revised_2.pdf) | 
 || ||| 
 || ||| 
 
