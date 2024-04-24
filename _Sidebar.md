@@ -1,5 +1,5 @@
 **Home**
-* [Introduction](Home)
+* [Intro](Home)
 
 
 ***
