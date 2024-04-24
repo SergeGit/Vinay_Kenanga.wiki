@@ -7,11 +7,8 @@
 **Study**
 
 **Mechanical**
-***
 
 **Electrical**
-***
 
 **Software**
-***
 
