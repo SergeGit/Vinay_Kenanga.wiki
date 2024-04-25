@@ -14,21 +14,22 @@ _Thus an AUV that can operate both efficiently and effectively at various differ
 _Control of such a vehicle is known to be difficult. Early attempts to develop a controller based around a gain-scheduled PID controller did not give satisfactory performance, with large disturbances in depth tracking when accelerating in surge and very slow convergence to depth set-points._
 
 
-## Hull design
-The hull design as a
+## Hull shape
+The two hull shapes of interest and feasible to make are: 
+* Conventional torpedo proportions
+* Laminar flow, bulbous hull to reduce drag
 
-* [Hydrodynamic simulation](https://www.youtube.com/watch?app=desktop&v=BDfQZlBNdsA)
-* [Hull shape design](https://journals.sagepub.com/doi/10.1177/1475090219863191)
-
-There comes a choice in the basic design form which influences the hydrodynamic properties of flow around it and which in turn influences the performance and effiecieny. Something which helps in the analysis of the flow are computational flow techniques (CFD), now according to this approach, the design form (B) on the right has a more streamlined form and has better flow charateristics around it, reduces power consumption. 
-
+The basic design form influences the hydrodynamic properties of flow around it and which in turn influences the performance and efficiency. Computational flow techniques (CFD) aid in flow analysis. According to this method, the design form (B) depicted on the right exhibits a more streamlined shape and superior flow characteristics, resulting in reduced power consumption.
 
 ![image](https://github.com/SergeGit/Vinay_Kenanga/assets/22202747/ec56a3c2-918c-4b79-9380-deede5b8ca79)
 
+However, the design (A) showcased on the left offers superior storage capacity and can accommodate larger equipment. The selection of design is predominantly influenced by the requirements of the platform.
 
+The chosen design form is the "Conventional torpedo-shaped proportions", selected for its ease of construction, maximized storage compartments, and modeling considerations.
 
-However the design (A) on the left has better storage and larger equipment carrying capacity. The choice of design is now largely influenced by the needs of the owner or organisation. Both designs have been used, but an AUV equipped with the most routine equipments and basic power storage for a medium endurance mission generally edges in favour of the cylindrical body shape. Having said that, there are underwater semi-submersibles and robots which come in a range of shapes and sizes including the design (B). Factors worth considering before making the choice would be power requirements, equipment capacity, manoeuvring characteristics and cost. Hope this helps in understanding why most AUVs are cylindrical although there are ways to make them more streamlined. LSD
-
+* [Hydrodynamic simulation](https://www.youtube.com/watch?app=desktop&v=BDfQZlBNdsA)
+* [Hull shape design](https://journals.sagepub.com/doi/10.1177/1475090219863191)
+* [AUV shapes](https://www.semanticscholar.org/paper/AUV-shapes-Combining-the-Practical-and-Hydrodynamic-Stevenson-Furlong/6b74f5d19c0885438e37feab2cdab295760bb2f4)
 
 ## Thruster layout
 ## Pressure vessel
