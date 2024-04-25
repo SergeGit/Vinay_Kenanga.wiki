@@ -1,21 +1,26 @@
 1. [Introduction](#introduction)
-
+1. [Project Overview](#project-overview)
+1. [Getting Started](#getting-started)
+1. [Documentation](#documentation)
+1. [Development Roadmap](#development-roadmap)
 
 # Introduction
 * Brief overview of the project
 * Purpose and goals of the AUV platform
 * Introduce the team (if applicable)
 
-Welcome to the Vinay_Kenanga wiki!
-The development of an Autonomous Underwater Vessel (AUV) for Powering and Manoeuvring Tests,
-This repository is a collection of code and documentation, tasked with converting a 1:60 scale model of a tanker into an autonomous self-propulsion vessel which could self-monitor its performance (seakeeping, manoeuvring and powering). The project is a part of the Master's Degree in Ship Science from the University of Southampton (2013).
+Welcome to the Vinay_Kenanga wiki! The wiki documents the development of an Autonomous Underwater Vessel (AUV) platform as a project. The AUV is developed from scratch and unlike its name suggests, it should be suitable for operating for longer periods of time without sailing over its own suction tube and sinking. 
 
-A key part of the project was setting up ROS on a linux processor and several complimenting Arduinos to monitor sensors and control hardware. The code for ROS (./ASV) and the Arduinos (./Arduinos) can be found in this repository.
+The purposes and goals for this platform are defined as:
+1. **Education and Learning:** Building and operating a hobby AUV can serve as an educational experience for enthusiasts interested in robotics, electronics, programming, and marine technology. The primary goal may be to acquire new skills and knowledge in these areas through hands-on experimentation and exploration.
+2. **Personal Project:** Building a hobby AUV can be a fulfilling personal project for individuals passionate about underwater robotics and engineering. The goal may be to challenge oneself, unleash creativity, and showcase technical abilities by designing and constructing a functional AUV from scratch or from kit components.
+3. **Exploration and Adventure:** Hobbyists may use their AUVs for recreational exploration of local lakes, ponds, rivers, or coastal waters. The goal may be to discover underwater environments, observe marine life, and document underwater scenery using onboard cameras or sensors.
+4. **Technology Development:** Hobby AUVs provide a platform for experimenting with new technologies, sensors, and control algorithms. The goal may be to innovate and develop novel solutions for AUV propulsion, navigation, communication, and sensing, pushing the boundaries of what is achievable with hobbyist-grade components.
 
-Another part of this project was developing a means to measure the sea state that the vessel was operating in, using a number of wavebuoys. The wavebuoys were kitted out with Lithium batteries, long-range radio communications, SD cards, 9DOF sensors, GPS and bluetooth; and relayed live information back to a shore computer which performed complex analysis via a GUI application (WABDAP). The code for the wavebuoy Arduinos and WABDAP can also be found in this repository (./WaveBuoy).
-
-There were many non-coding tasks in the project, including development of the power train and steering mechanism and accurate model-scaling of the real-life vessel, which can also be read about in the main report.
-
+The team has limited background in AUV building and in the project, the studies and development for the AUV into the following sections will be documented:
+1. Mechanical
+2. Electrical
+3. Software 
 
 # Project Overview
 * Detailed description of the AUV platform
@@ -41,11 +46,6 @@ There were many non-coding tasks in the project, including development of the po
 * Planned features and enhancements
 * Milestones and timeline
 * Future goals for the project
-
-# Community
-* Links to community forums, chat channels, or mailing lists
-* Ways to get involved with the project
-* Acknowledgments and thanks to contributors
 
 # License
 * Information about the project's license
