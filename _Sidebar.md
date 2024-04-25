@@ -3,6 +3,7 @@
 ***
 
 * [Roadmap](AUV-Development-Roadmap)
+* Conceptual design
 * Study
 * Mechanical
 * Electrical
