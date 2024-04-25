@@ -1,4 +1,4 @@
-# Hobby AUV Development Roadmap
+# Development roadmap
 
 ## 1. Conceptualization and Goal Setting
 - Define the purpose and objectives of the hobby AUV project.
