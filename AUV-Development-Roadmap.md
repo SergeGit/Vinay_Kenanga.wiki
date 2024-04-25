@@ -1,7 +1,7 @@
 # Planning
+* [Roadmap creation](https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file)
 
-
-# Development roadmap
+# Development steps
 
 ## 1. Conceptualization and Goal Setting
 - Define the purpose and objectives of the hobby AUV project.
