@@ -5,15 +5,23 @@
 1. [Development Roadmap](#development-roadmap)
 
 # Introduction
-Welcome to the Vinay Kenanga wiki! The wiki documents the development of an Autonomous Underwater Vessel (AUV) platform as a project. The AUV is developed from scratch and unlike its name suggests, it should be suitable for operating for longer periods of time without sailing over its own suction tube and sinking. 
 
+Welcome to the Vinay Kenanga wiki! This wiki documents the development of an Autonomous Underwater Vessel (AUV) platform as a project. The AUV is being developed from scratch, and contrary to its name, it is designed to operate for longer periods of time without sailing over its own suction tube and sinking.
+
+## Purposes and Goals
 The purposes and goals for this platform are defined as:
+
 1. **Education and Learning:** Building and operating a hobby AUV can serve as an educational experience for enthusiasts interested in robotics, electronics, programming, and marine technology. The primary goal may be to acquire new skills and knowledge in these areas through hands-on experimentation and exploration.
+
 2. **Personal Project:** Building a hobby AUV can be a fulfilling personal project for individuals passionate about underwater robotics and engineering. The goal may be to challenge oneself, unleash creativity, and showcase technical abilities by designing and constructing a functional AUV from scratch or from kit components.
+
 3. **Exploration and Adventure:** Hobbyists may use their AUVs for recreational exploration of local lakes, ponds, rivers, or coastal waters. The goal may be to discover underwater environments, observe marine life, and document underwater scenery using onboard cameras or sensors.
+
 4. **Technology Development:** Hobby AUVs provide a platform for experimenting with new technologies, sensors, and control algorithms. The goal may be to innovate and develop novel solutions for AUV propulsion, navigation, communication, and sensing, pushing the boundaries of what is achievable with hobbyist-grade components.
 
-The team has limited background in AUV building and in the project, the studies and development for the AUV into the following sections will be documented:
+## Project Documentation
+The team has limited background in AUV building, and in this project, the studies and development for the AUV will be documented under the following sections:
+
 1. **Mechanical:**
 2. **Electrical:**
 3. **Software:** 
