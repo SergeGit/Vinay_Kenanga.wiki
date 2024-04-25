@@ -11,13 +11,13 @@ Welcome to the Vinay Kenanga wiki! This wiki documents the development of an Aut
 ## Purposes and Goals
 The purposes and goals for this platform are defined as:
 
-1. **Education and Learning:** Building and operating a hobby AUV can serve as an educational experience for enthusiasts interested in robotics, electronics, programming, and marine technology. The primary goal may be to acquire new skills and knowledge in these areas through hands-on experimentation and exploration.
+1. **Education and Learning:** Building and operating aan AUV to serve as an educational experience our interest in robotics, electronics, programming, and marine technology. The primary goal may be to acquire new skills and knowledge in these areas through hands-on experimentation and exploration.
 
-2. **Personal Project:** Building a hobby AUV can be a fulfilling personal project for individuals passionate about underwater robotics and engineering. The goal may be to challenge oneself, unleash creativity, and showcase technical abilities by designing and constructing a functional AUV from scratch or from kit components.
+2. **Personal Project:** Building a hobby AUV with the goal to challenge oneself, unleash creativity, and showcase technical abilities by designing and constructing a functional AUV from scratch.
 
-3. **Exploration and Adventure:** Hobbyists may use their AUVs for recreational exploration of local lakes, ponds, rivers, or coastal waters. The goal may be to discover underwater environments, observe marine life, and document underwater scenery using onboard cameras or sensors.
+3. **Exploration and Adventure:** Recreational exploration of local lakes, ponds, or rivers. Discovery and mapping of underwater environments, observe marine life, and document underwater scenery using onboard cameras or sensors.
 
-4. **Technology Development:** Hobby AUVs provide a platform for experimenting with new technologies, sensors, and control algorithms. The goal may be to innovate and develop novel solutions for AUV propulsion, navigation, communication, and sensing, pushing the boundaries of what is achievable with hobbyist-grade components.
+4. **Technology Development:** Experimentation with new technologies, sensors, and control algorithms. The goal may be to innovate and develop novel solutions for AUV propulsion, navigation, communication, and sensing, pushing the boundaries of what is achievable with hobbyist-grade components.
 
 ## Project Documentation
 The team has limited background in AUV building, and in this project, the studies and development for the AUV will be documented under the following sections:
