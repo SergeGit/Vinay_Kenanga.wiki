@@ -5,6 +5,6 @@
 * Software
 
 ***
-**Resources**
+**Research**
 * [Links](Info)
 
