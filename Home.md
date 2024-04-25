@@ -1,3 +1,6 @@
+1. Introduction](Introduction)
+
+
 # Introduction
 * Brief overview of the project
 * Purpose and goals of the AUV platform
