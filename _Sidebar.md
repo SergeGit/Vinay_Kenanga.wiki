@@ -1,13 +1,8 @@
-**[Home](Home)**
-
-***
-**Study**
-
-**Mechanical**
-
-**Electrical**
-
-**Software**
+* [Home](Home)
+* Study
+* Mechanical
+* Electrical
+* Software
 
 ***
 **Resources**
