@@ -59,6 +59,8 @@ The chosen design form is the "Conventional torpedo-shaped proportions", selecte
 * [Maya UAV payload exampke](https://www.researchgate.net/publication/27667377_The_small_Maya_AUV_-_Initial_field_results)
 
 # Hydrodynamic performance
+* [Mechanical design AUV Maya](https://welcome.isr.tecnico.ulisboa.pt/wp-content/uploads/2015/05/1532_C5.pdf)
+
 ## Buoyancy
 * [Achimedes principle](https://courses.lumenlearning.com/suny-osuniversityphysics/chapter/14-4-archimedes-principle-and-buoyancy/)
 * [Calculation of motor force  for sinking](https://www.researchgate.net/publication/304294080_Design_and_development_of_a_Remotely_Operated_Underwater_Vehicle)
