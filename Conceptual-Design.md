@@ -27,7 +27,16 @@ The basic design form influences the hydrodynamic properties of flow around it a
 
 However, the design (A) showcased on the left offers superior storage capacity and can accommodate larger equipment. The selection of design is predominantly influenced by the requirements of the platform.
 
+The parameter to consider for selecting a frame are:
+* Component integration
+* Ease of production
+* Material suitability/availability/cost
+* Adaptability
+* Weight
+* Centre of gravity of the frame
+
 The chosen design form is the "Conventional torpedo-shaped proportions", selected for its ease of construction, maximized storage compartments, and modeling considerations.
+
 
 * [Hydrodynamic simulation](https://www.youtube.com/watch?app=desktop&v=BDfQZlBNdsA)
 * [Hull shape design](https://journals.sagepub.com/doi/10.1177/1475090219863191)
