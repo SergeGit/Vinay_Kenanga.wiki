@@ -56,8 +56,18 @@ The chosen design form is the "Conventional torpedo-shaped proportions", selecte
 |                    	|           	|
 |                    	|           	|
 
+* [Maya UAV payload exampke](https://www.researchgate.net/publication/27667377_The_small_Maya_AUV_-_Initial_field_results)
 
 # Hydrodynamic performance
 ## Buoyancy
 * [Achimedes principle](https://courses.lumenlearning.com/suny-osuniversityphysics/chapter/14-4-archimedes-principle-and-buoyancy/)
 * [Calculation of motor force  for sinking](https://www.researchgate.net/publication/304294080_Design_and_development_of_a_Remotely_Operated_Underwater_Vehicle)
+* [Weight breakdown - SotonAUV](https://www.researchgate.net/figure/Weight-Breakdown-for-SotonAUV_tbl1_39997311)
+
+## Drag analysis
+* [CFD examples](https://www.researchgate.net/publication/330944920_Review_of_Autonomous_Underwater_Vehicles)
+* [Drag table](https://welcome.isr.tecnico.ulisboa.pt/wp-content/uploads/2015/05/1532_C5.pdf)
+
+# Depth control
+* [Variable bouyancy](https://www.researchgate.net/profile/Anton-Tolstonogov/publication/315382615_Depth_Control_Methods_of_Variable_Buoyancy_AUV/links/5a5f50bcaca2727352435e42/Depth-Control-Methods-of-Variable-Buoyancy-AUV.pdf)
+* [Depth and modelling AUV Maya](https://welcome.isr.tecnico.ulisboa.pt/wp-content/uploads/2015/05/1531_C4.pdf)
