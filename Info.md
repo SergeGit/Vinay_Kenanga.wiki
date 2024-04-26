@@ -87,3 +87,4 @@ Determining underwater stability typically involves a combination of theoretical
 | Autonomous Surface vessel | Bitbucket repo | [Bitbucket](https://bitbucket.org/jamesnhawkes/autonomous-ship-and-wavebuoys/src/master/), [Github](https://github.com/Southampton-Maritime-Robotics/Autonomous-Ship-and-Wavebuoys/blob/master/README.md) | 
 | ArduSub | Wiki | [link](https://www.ardusub.com/) | 
 | Bluefin | products | [Sandshark](https://gdmissionsystems.com/products/underwater-vehicles/bluefin-sandshark-autonomous-underwater-vehicle), [Bluefin 21](https://gdmissionsystems.com/products/underwater-vehicles/bluefin-21-autonomous-underwater-vehicle) | 
+| Maya AUV | Wiki | [link](https://en.wikipedia.org/wiki/Maya_AUV_India) |
