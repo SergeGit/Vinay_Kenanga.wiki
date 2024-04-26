@@ -66,6 +66,8 @@ The chosen design form is the "Conventional torpedo-shaped proportions", selecte
 * [Calculation of motor force  for sinking](https://www.researchgate.net/publication/304294080_Design_and_development_of_a_Remotely_Operated_Underwater_Vehicle)
 * [Weight breakdown - SotonAUV](https://www.researchgate.net/figure/Weight-Breakdown-for-SotonAUV_tbl1_39997311)
 
+Stability = center of gravity of AUV should be low
+
 ## Drag analysis
 * [CFD examples](https://www.researchgate.net/publication/330944920_Review_of_Autonomous_Underwater_Vehicles)
 * [Drag table](https://welcome.isr.tecnico.ulisboa.pt/wp-content/uploads/2015/05/1532_C5.pdf)
