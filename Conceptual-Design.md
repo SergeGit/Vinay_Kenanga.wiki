@@ -69,6 +69,7 @@ The chosen design form is the "Conventional torpedo-shaped proportions", selecte
 ## Drag analysis
 * [CFD examples](https://www.researchgate.net/publication/330944920_Review_of_Autonomous_Underwater_Vehicles)
 * [Drag table](https://welcome.isr.tecnico.ulisboa.pt/wp-content/uploads/2015/05/1532_C5.pdf)
+* [CFD in journal example](https://www.intechopen.com/chapters/64759)
 
 # Depth control
 * [Variable bouyancy](https://www.researchgate.net/profile/Anton-Tolstonogov/publication/315382615_Depth_Control_Methods_of_Variable_Buoyancy_AUV/links/5a5f50bcaca2727352435e42/Depth-Control-Methods-of-Variable-Buoyancy-AUV.pdf)
