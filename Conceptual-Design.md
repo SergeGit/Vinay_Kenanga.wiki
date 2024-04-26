@@ -58,5 +58,6 @@ The chosen design form is the "Conventional torpedo-shaped proportions", selecte
 
 
 # Hydrodynamic performance
-
+## Buoyancy
+* [Achimedes principle](https://courses.lumenlearning.com/suny-osuniversityphysics/chapter/14-4-archimedes-principle-and-buoyancy/)
 * [Calculation of motor force  for sinking](https://www.researchgate.net/publication/304294080_Design_and_development_of_a_Remotely_Operated_Underwater_Vehicle)
