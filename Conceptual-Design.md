@@ -73,6 +73,20 @@ Stability = center of gravity of AUV should be low
 * [Drag table](https://welcome.isr.tecnico.ulisboa.pt/wp-content/uploads/2015/05/1532_C5.pdf)
 * [CFD in journal example](https://www.intechopen.com/chapters/64759)
 
+
+CFD analysis
+https://iopscience.iop.org/article/10.1088/1755-1315/476/1/012075/pdf
+https://www.mdpi.com/2311-5521/6/7/252
+https://eprints.soton.ac.uk/47125/2/ABP_OCEANS07.pdf
+https://www.scirp.org/pdf/ojfd_2020031314211985.pdf
+https://eprints.soton.ac.uk/47125/2/ABP_OCEANS07.pdf
+https://stdj.scienceandtechnology.com.vn/index.php/stdj/article/view/2511
+https://www.youtube.com/watch?v=HGqH38NCA2w
+https://www.youtube.com/watch?v=klM30avz0eg
+https://www.youtube.com/watch?v=1adqULktJDU
+
+
+
 # Depth control
 * [Variable bouyancy](https://www.researchgate.net/profile/Anton-Tolstonogov/publication/315382615_Depth_Control_Methods_of_Variable_Buoyancy_AUV/links/5a5f50bcaca2727352435e42/Depth-Control-Methods-of-Variable-Buoyancy-AUV.pdf)
 * [Depth and modelling AUV Maya](https://welcome.isr.tecnico.ulisboa.pt/wp-content/uploads/2015/05/1531_C4.pdf)
