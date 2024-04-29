@@ -4,9 +4,9 @@
 
 * [Roadmap](AUV-Development-Roadmap)
 * [Concept](Conceptual-Design)
-* Study
-* Mechanical
-* Electrical
+* [Theoretical model](System-Modeling)
+* [Mechanical design](Mechanical-Design)
+* [Electrical design](Electrical-Design)
 * Software
 
 ***
