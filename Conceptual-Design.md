@@ -55,9 +55,15 @@ The chosen design form is the "Conventional torpedo-shaped proportions", selecte
 * [AUV shapes](https://www.semanticscholar.org/paper/AUV-shapes-Combining-the-Practical-and-Hydrodynamic-Stevenson-Furlong/6b74f5d19c0885438e37feab2cdab295760bb2f4)
 
 # Control Surfaces
+## Over-Actuated design
+The Delphin2 AUV is a hover-capable torpedo shaped AUV. It has a rear propeller, four independently actuated control surfaces at the rear, and two vertical and two horizontal through-body tunnel thrusters, see Figure 4.2. The rear propeller produces the thrust necessary for forward propulsion and the control surfaces are used to adjust the vehicle’s yaw, pitch, and if desired, roll, at medium to high surge velocities. At low (and zero) surge velocities the two vertical tunnel thrusters are used to control the AUV’s depth and pitch, whilst the two horizontal tunnel thrusters are used to control the AUV’s yaw and sway velocity. When operating at low speeds the vehicle has the ability to control five degrees-of-freedom (DOF), but when the surge velocity of the vehicle is sufficiently high the AUV has the ability to control all six DOF. When operating with a surge velocity the vehicle is over-actuated, with more active actuators than DOF.
+
+![image](https://github.com/SergeGit/Vinay_Kenanga/assets/22202747/78888320-f6c3-4fb2-a696-597ce0906c67)
 
 
 ## Thruster layout
+
+
 ## Pressure vessel
 
 | **Parameter**      	| **Value** 	|
