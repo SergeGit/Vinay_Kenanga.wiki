@@ -12,7 +12,35 @@ The manoeuvring of both surface ships and underwater vehicles is a complex non l
 It is standard practice to decouple the six DOF into horizontal and vertical motion and simplify the problem to a set of linear equations. 
 ![image](https://github.com/SergeGit/Vinay_Kenanga/assets/22202747/97d9ec99-02e6-4511-9298-fcfb037a8445)
 
+# Bare Hull Performance
+## Straight line performance
+Since an AUV must carry its power source, a good understanding of both the propulsion and hotel load is required at the early design stage in order to predict the range of the AUV. The drag experienced by an AUV operating in deep water away from the free surface and travelling in a straight line is a direct result of the viscosity of the water. The viscous effects may be split into two components: the skin friction drag due to the viscous shear of the fluid flowing along the hull and the (pressure) form drag due to the development of the boundary layer and the resulting differential pressure distribution fore and aft along the hull.
 
+![image](https://github.com/SergeGit/Vinay_Kenanga/assets/22202747/74227c45-aefb-4ca5-88e9-1b4107023b09)
+
+![image](https://github.com/SergeGit/Vinay_Kenanga/assets/22202747/acf90adf-b029-45e1-b757-64a44fdbab58)
+
+## Yawed Performance
+
+
+# Control Surfaces
+Flight style AUVs course keeping and manoeuvring is achieved using control surfaces. Typically AUVs have their control surfaces configured in either a cruciform, ’+’ stern arrangement or in an ’x’ foil arrangement (see Figures 3.10 and 3.11). Each configuration is able to induce a pitch and yaw moment while the ’x’ stern arrangement is also able to induce a roll moment. Table 3.5 discusses what effect control surface configuration has on the hydrodynamics, control and practical vehicle design. The improved manoeuvrability with an ’x’ stern configuration is demonstrated by Jackson (1993) for the USS Albacore, which had a full scale turning circle of 300 yards with a ’+’ stern arrangement and 165 yards, with an ’x’ stern arrangement.
+
+![image](https://github.com/SergeGit/Vinay_Kenanga/assets/22202747/8a786aa9-15ef-4e92-907d-b5c703c53e47)
+
+# Open Water Propeller Performance
+Almost all AUVs use a screw-type propeller since in general they are the most efficient propulsion device at the typical operating speed of an AUV, Sharkh (2002). The motion of a marine screw propeller combines a rotation with a translation along the axis of rotation, O’Brian (1969). The propeller draws ambient fluid from in front of the blades, applies a pressure loading onto the fluid and then discharges the fluid behind the propeller at a higher velocity. The propeller itself consists of a series of identical twisted blades uniformly distributed around a central hub, which is mounted on a central driving shaft. Each blade acts as an aerofoil with a pressure and suction face, which in turn leads to a tip vortex at the tip of each blade. The tip vortices follow a helicoidal trace downstream of the propeller. Angular momentum transferred to the flow by the action of the propeller leads to a hub vortex downstream of the propeller.
+
+## Propeller characteristics
+![image](https://github.com/SergeGit/Vinay_Kenanga/assets/22202747/4e5abd46-fb19-46b5-abdf-8db4fdfeb7b1)
+
+
+# Hull-Rudder Interaction
+For course keeping and manoeuvring, it is advantageous to place the control surfaces as far aft as possible to increase the moment arm. However, this coincides with the widest part of the boundary layer. The slower moving fluid within the boundary layer will reduce the performance of the rudder compared to free stream. Also, when a boundary layer encounters a obstacle such as a control surface mounted on the same surface, the pressure gradient around the obstacle produce 3D separation with horseshoe vortices that wrap around the obstacle (see Figure 3.16).
+ 
+![image](https://github.com/SergeGit/Vinay_Kenanga/assets/22202747/951236fb-b04b-4ec8-8bbc-1879f94a8d29)
+
+# Hull-Propeller Interaction
 
 
 # Links
