@@ -11,6 +11,7 @@ The manoeuvring of both surface ships and underwater vehicles is a complex non l
 
 It is standard practice to decouple the six DOF into horizontal and vertical motion and simplify the problem to a set of linear equations. 
 ![image](https://github.com/SergeGit/Vinay_Kenanga/assets/22202747/97d9ec99-02e6-4511-9298-fcfb037a8445)
+![image](https://github.com/SergeGit/Vinay_Kenanga/assets/22202747/782cb0ef-da4f-4ca8-9bc9-bcdf0ca7e9b6)
 
 # Bare Hull Performance
 ## Straight line performance
