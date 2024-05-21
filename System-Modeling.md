@@ -46,3 +46,4 @@ For course keeping and manoeuvring, it is advantageous to place the control surf
 
 # Links
 * [AUV modelling (with resources) in MATLAB: AUV Deep Dive](https://github.com/mathworks-robotics/modeling-and-simulation-of-an-AUV-in-Simulink)
+* [Near real-time simulation](https://ieeexplore.ieee.org/document/9475548)
