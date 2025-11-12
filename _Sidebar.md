@@ -2,8 +2,8 @@
 
 ***
 # System
-* [Mission / Requirements](Requirements-Design)
-* [Architecture](System_Architecture-Design)
+* [System Requirements](Requirements-Design)
+* [System Architecture](System_Architecture-Design)
 
 ***
 * [Roadmap](AUV-Development-Roadmap)
