@@ -73,3 +73,8 @@ Create a docs structure like:
       - adr-001-control-architecture.md  # Architecture Decision Records
 ```
 
+# Practical Starting Point
+If you're just beginning, start with these three in order:
+1. **Mission Statement + Requirements (1-2 pages)** - Get everyone aligned on "what are we actually building?"
+2. **System Block Diagram (visual)** - Show the major subsystems and their relationships
+3. **Interface Specification Template** - Define what information needs to flow between agents
